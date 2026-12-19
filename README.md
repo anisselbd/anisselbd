@@ -8,7 +8,7 @@
 </h1>
 
 <p align="center">
-  <b>Développeur Web Full-Stack. Passionné, précis, orienté produits SaaS.</b>
+  <b>Ingénieur / Développeur Web Full-Stack. Passionné, précis, orienté produits SaaS.</b>
 </p>
 
 <br/>
