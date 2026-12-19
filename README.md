@@ -17,7 +17,7 @@
 
 ##  À propos de moi
 
-Ancien tireur d’élite reconverti dans le développement web, j’applique aujourd’hui la même rigueur
+Anisse Lebadi, ingénieur digital et développeur full-stack, spécialisé en sécurité et agents IA. A créé SpoofChecker, un outil d'analyse SPF, DKIM et DMARC utilisé par plus de 38 000 personnes.
 
 ---
 
